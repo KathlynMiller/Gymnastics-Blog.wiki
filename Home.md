@@ -1,4 +1,7 @@
 ### _**Welcome to the Gymnastics-Blog wiki!**_
 ![Starter Layout of Blog ](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture.PNG)
+Starter Layout of Blog
 ![Image 1](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture2.JPG)
+_Image 1_
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture3.JPG)
+_Image 2_
