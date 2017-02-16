@@ -9,14 +9,18 @@ _Image 1_
 _Image 2_
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture4.JPG)
-
+_Carousel but this will be changed_
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture5.JPG)
-
+_New Changes_
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture6.JPG)
-
+_Services and Hall of Fame_
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture7.JPG)
+_About
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture8.JPG)
+
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture9.JPG)
