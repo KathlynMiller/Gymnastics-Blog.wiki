@@ -7,3 +7,5 @@ _Image 1_
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture3.JPG)
 _Image 2_
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture4.JPG)
