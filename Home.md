@@ -12,3 +12,5 @@ _Image 2_
 
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture5.JPG)
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture6.JPG)
