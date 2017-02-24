@@ -20,7 +20,8 @@ _Services and Hall of Fame_
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture7.JPG)
 _About_
 
-
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture8.JPG)
+_USA Team_
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture9.JPG)
 _Contact Us_
