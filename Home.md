@@ -26,5 +26,8 @@ _USA Team_
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture9.JPG)
 _Contact Us_
 
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture10.JPG)
+Bio of Gymnasts Part 1
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture11.JPG)
+Bio of Gymnasts Part 2
