@@ -33,3 +33,7 @@ Bio of Gymnasts Part 1
 Bio of Gymnasts Part 2
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture12.JPG)
+Added pop up 1
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture13.JPG)
+Added pop up 2
