@@ -37,3 +37,15 @@ Added pop up 1
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture13.JPG)
 Added pop up 2
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture14.JPG)
+Added pop up 3
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture15.JPG)
+Added pop up 4
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture16.JPG)
+Added pop up 5
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture17.JPG)
+Added pop up 6
