@@ -49,3 +49,9 @@ Added pop up 5
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture17.JPG)
 Added pop up 6
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture18.JPG)
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture19.JPG)
+
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture20.JPG)
