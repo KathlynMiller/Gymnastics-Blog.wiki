@@ -57,7 +57,7 @@ Added pop up 6 for Gabby sponsoring nintendo
 3/6/17
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture18.JPG)
-
+Added Team picture for Service page
 3/7/17
 
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture19.JPG)
