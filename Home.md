@@ -32,36 +32,40 @@ Bio of Gymnasts Part 1
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture11.JPG)
 Bio of Gymnasts Part 2
 
+## 3/1/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture12.JPG)
 Added pop up 1 for Simone's dress
-3/1/17
 
+## 3/2/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture13.JPG)
 Added pop up 2 for Laurie's dress
-3/2/17
 
+## 3/2/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture14.JPG)
 Added pop up 3 for Gabby's dress
-3/2/17
 
+## 3/3/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture15.JPG)
 Added pop up 4 for Simone sponsoring nike fitness
-3/3/17
 
+
+## 3/3/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture16.JPG)
 Added pop up 5 for Laurie sponsoring at mets game
-3/3/17
 
+
+## 3/6/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture17.JPG)
 Added pop up 6 for Gabby sponsoring nintendo
-3/6/17
 
+## 3/7/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture18.JPG)
 Added Team picture for Service page
-3/7/17
 
+## 3/8/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture19.JPG)
 Starting to make contact name
-3/8/17
+
+## 3/16/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture20.JPG)
-Finish making contact page for websites so that people can send their feedback 3/14/17
+Finish making contact page for websites so that people can send their feedback but haven't connect to server yet 3/14/17
