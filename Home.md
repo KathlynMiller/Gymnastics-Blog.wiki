@@ -68,4 +68,6 @@ Starting to make contact name
 
 ## 3/16/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture20.JPG)
-Finish making contact page for websites so that people can send their feedback but haven't connect to server yet 3/14/17
+Finish making contact page for websites so that people can send their feedback but haven't connect to server yet 
+
+## 4/4/17
