@@ -71,5 +71,5 @@ Starting to make contact name
 Finish making contact page for websites so that people can send their feedback but haven't connect to server yet 
 
 ## 4/4/17
-https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture23.JPG
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture23.JPG)
 Finish putting images for throwback page and now will put dates of birth for each.
