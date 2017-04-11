@@ -76,4 +76,4 @@ Finish putting images for throwback page and now will put dates of birth for eac
 
 ## 4/11/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture24.JPG)
-Added Terms of Use, Private Policy and icons at the bottom of the website
+Added Copyright, Terms of Use, Private Policy and icons at the bottom of the website
