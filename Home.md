@@ -73,3 +73,7 @@ Finish making contact page for websites so that people can send their feedback b
 ## 4/4/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture23.JPG)
 Finish putting images for throwback page and now will put dates of birth for each.
+
+## 4/11/17
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture24.JPG)
+Added Terms of Use, Private Policy and icons at the bottom of the website
