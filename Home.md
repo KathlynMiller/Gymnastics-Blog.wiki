@@ -77,3 +77,7 @@ Finish putting images for throwback page and now will put dates of birth for eac
 ## 4/11/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture24.JPG)
 Added Copyright, Terms of Use, Private Policy and icons at the bottom of the website
+
+## 4/18/17
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture25.JPG)
+New Gymnastics Animation, doing a giant on bars.
