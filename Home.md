@@ -81,3 +81,7 @@ Added Copyright, Terms of Use, Private Policy and icons at the bottom of the web
 ## 4/18/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture25.JPG)
 New Gymnastics Animation, doing a giant on bars.
+
+## 4/26/17
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture26.JPG)
+My gifs aren't working right now but i will still fix them, this is first the problem i've had with my website
