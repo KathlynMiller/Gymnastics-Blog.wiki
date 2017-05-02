@@ -87,5 +87,5 @@ New Gymnastics Animation, doing a giant on bars.
 My gifs aren't working right now but i will still fix them, this is first the problem i've had with my website
 
 ## 5/2/17
-
-I got my gifs to work on my website
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture27.JPG)
+I got my gifs to work on my website and if you hover over the gif it will show where the gif is from with links to the website Tenor, showing is twitter and facebook.
