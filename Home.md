@@ -85,3 +85,7 @@ New Gymnastics Animation, doing a giant on bars.
 ## 4/26/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture26.JPG)
 My gifs aren't working right now but i will still fix them, this is first the problem i've had with my website
+
+## 5/2/17
+
+I got my gifs to work on my website
