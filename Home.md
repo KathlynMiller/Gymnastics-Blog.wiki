@@ -89,3 +89,7 @@ My gifs aren't working right now but i will still fix them, this is first the pr
 ## 5/2/17
 ![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture27.JPG)
 I got my gifs to work on my website and if you hover over the gif it will show where the gif is from with links to the website Tenor, showing is twitter and facebook.You can also embed and copy the link of the gif
+
+## 5/9/17
+![](https://github.com/KathlynMiller/Gymnastics-Blog/blob/master/Documentation/Capture28.JPG)
+i made my taskbar black but i dont really like it because it doesn't look clean and looks like it overlaps certain things
